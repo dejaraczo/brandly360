@@ -4,7 +4,9 @@ spring:
   jpa:
     hibernate.ddl-auto: update                          # produkcyjnie: Flyway
     open-in-view: false
-
+  h2:
+    console:
+      enabled: true
 scraper:
   page-timeout-ms: 30000
   hosts:
