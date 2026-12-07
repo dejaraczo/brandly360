@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/filters;AUTO_SERVER=TRUE   # produkcyjnie: jdbc:postgresql://...
+  jpa:
+    hibernate.ddl-auto: update                          # produkcyjnie: Flyway
+    open-in-view: false
+
+scraper:
+  page-timeout-ms: 30000
+  hosts:
+    "[www.mediaexpert.pl]":                              # nawiasy + cudzysłów: inaczej kropki rozbijają klucz na poziomy
+      filter-group: ".filter-group"                     # jedna grupa filtrów (CENA, MARKA, ...)
+      filter-name: ".header .title .text"               # nazwa filtra (uwaga: .filter-name to klasa WARTOŚCI, nie filtra)
+      value-item: ".filter-item"                        # jedna wartość w grupie
+      value-name: ".filter-name"
+      value-count: ".count"                             # "(47)"
+      wait-for: ".filter-group .filter-item"
+      expand: "button[data-cy='showMoreItemsFilterLink']"   # "Pokaż więcej" - domyślnie widocznych jest tylko 5 wartości

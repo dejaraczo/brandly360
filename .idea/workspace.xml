@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7ee56492-c825-41f1-b77c-be1ea1fe00cb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/filters.lock.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/filters.mv.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/debug/1796676053405.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/debug/1796676053405.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/0.8.78" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/01_1920x358.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/134428655" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/134428655.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/1785960971673648" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/2019550_x3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/AI-90x90px.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/CqC5d2I7owKIz7mhLtQH.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Dobra_Marka_2025_sticker_90x90.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/ID-625522" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Kamera-SETTI-SC842-2-nowe.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Kamera-SETTI-SC842-frontowe-nowe.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Kamera-SETTI-SC940-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Kamera-TP-LINK-Tapo-C200-przod.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/Kamera-TP-LINK-Tapo-C200.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB(1).jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB(2).jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB555.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-08-10T082014.398.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-10-01T105710.516.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-11-05T154846.431.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-11-12T125323.003.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-11-17T122409.872.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_-_2026-12-03T152828_091_6f868619973c.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_1(1).jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB_46.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_slider-1_1083x100_60kB__76__abcf56e88ebd.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new_-_2026-08-12T075250.393.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new_-_2026-11-18T094115.344.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new_-_2026-12-03T154939_767_7cb1af2f5111.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new_10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new_26.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/_me_zawieszka_195x48_emblemat_new__7__2ed6293c4555.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/a5djhgfu7i1j3.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/adsct" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/adsct(1)" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/adsct(2)" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/adsct(3)" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/app.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/bat.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/boot.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/common.background_parallax.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/common.header.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/core.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/css2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/do-20-rat_okragle_rogi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(1).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(10).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(2).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(3).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(4).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(5).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(6).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(7).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(8).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f(9).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/f.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/fbevents.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/gtm.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-akumulator.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-lan.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-poe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-wewnetrzna.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-wifi.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/kamera-zewnetrzna.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/lazy.common.footer.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/lazy.common.leasing_postscript.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/lazy.common.menu_links.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/lazy.common.product_card.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/ld.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/loader-black.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/loader-white.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/main.24b92102.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/main.modern.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/me-logo(1).png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/me-logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/mobileAppEmblemPhoneIcon.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/otBannerSdk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/otSDKStub.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/paypo_okragle_rogi_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/powered_by_logo.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/qr-code.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/route.product_list.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource(1).html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource(2).html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource(3).html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource(4).html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/saved_resource.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/synerise-javascript-sdk.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/token_create.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/tune.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/uwt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/widget.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/xPjIw7iDs2lJcwjXpN0u4G0K2v59pDizRxVUH076mfVYXq-W" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/xPjIw7iDs2lScRqp1adY7mdt2v59pDizRxVUH076mfVYXq-W" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/samples/Kamery IP - niskie ceny i setki opinii w Media Expert_files/xPjIw7iDtRMoDGGh1qQqmgIJ2v59pDizRxVUH076mfVYXq-W" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/import-html.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/FilterScraperApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/api/Dto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/api/FilterController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/domain/Category.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/domain/Filter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/domain/FilterValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/domain/Host.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/repo/CategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/repo/HostRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/scrape/FilterExtractor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/scrape/PageFetcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/scrape/ParsedFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/scrape/ScraperProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/service/QueryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/service/ScrapeService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/pl/brandly/filterscraper/FilterExtractorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/mediaexpert-kamery-ip-filters.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="3N9snFvblwvwUkUMVa6yV9cv3rW" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "last_opened_file_path": "/Users/yelenito/dev/brandly360/src/main/resources",
+    "onboarding.tips.debug.path": "/Users/yelenito/dev/brandly360/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources" />
+      <recent name="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/scrape" />
+      <recent name="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/service" />
+      <recent name="$PROJECT_DIR$/src/main/java/pl/brandly/filterscraper/api" />
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/samples" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.FilterScraperApplication">
+    <configuration name="FilterScraperApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pl.brandly.filterscraper.FilterScraperApplication" />
+      <module name="filter-scraper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pl.brandly.filterscraper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+      <module name="brandly360" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FilterExtractorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter-scraper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pl.brandly.filterscraper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="pl.brandly.filterscraper" />
+      <option name="MAIN_CLASS_NAME" value="pl.brandly.filterscraper.FilterExtractorTest" />
+      <option name="METHOD_NAME" value="" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="filter-scraper [compile,exec:java,-D...]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="compile" />
+                <option value="exec:java" />
+                <option value="-D" />
+                <option value="exec.mainClass=com.microsoft.playwright.CLI" />
+                <option value="-D" />
+                <option value="exec.args=install chromium" />
+              </list>
+            </option>
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="filter-scraper [spring-boot:run]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="spring-boot:run" />
+              </list>
+            </option>
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="Unnamed" type="Remote" nameIsGenerated="true">
+      <module name="filter-scraper" />
+      <option name="USE_SOCKET_TRANSPORT" value="true" />
+      <option name="SERVER_MODE" value="false" />
+      <option name="SHMEM_ADDRESS" />
+      <option name="HOST" value="localhost" />
+      <option name="PORT" value="5005" />
+      <option name="AUTO_RESTART" value="false" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.FilterScraperApplication" />
+      <item itemvalue="Application.Main" />
+      <item itemvalue="JUnit.FilterExtractorTest" />
+      <item itemvalue="Maven.filter-scraper [spring-boot:run]" />
+      <item itemvalue="Maven.filter-scraper [compile,exec:java,-D...]" />
+      <item itemvalue="Remote JVM Debug.Unnamed" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.FilterScraperApplication" />
+        <item itemvalue="JUnit.FilterExtractorTest" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7ee56492-c825-41f1-b77c-be1ea1fe00cb" name="Changes" comment="" />
+      <created>1796670782994</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796670782994</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
